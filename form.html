@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" value="Debansh Rajkhowa" required><br><br>
+
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" value="21" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" value="abcd@example.com" required><br><br>
+
+            <label for="grade">Grade/Class:</label><br>
+            <input type="text" id="grade" name="grade" value="10-B"><br><br>
+
+            <label for="gender">Gender:</label><br>
+            <select id="gender" name="gender">
+                <option value="">--Select--</option>
+                <option value="male" selected>Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Hobbies & Comments</legend>
+
+            <label>Hobbies:</label><br>
+            <input type="checkbox" name="hobbies" value="sports" checked> Sports<br>
+            <input type="checkbox" name="hobbies" value="music" checked> Music<br>
+            <input type="checkbox" name="hobbies" value="reading"> Reading<br><br>
+
+            <label for="comments">Additional Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="40">I enjoy participating in school events and learning new skills.</textarea><br><br>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
