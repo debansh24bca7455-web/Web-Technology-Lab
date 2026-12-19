@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expandable Image Panels</title>
+
+    <style>
+        body {
+            font-family: 'Muli', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            width: 90%;
+        }
+
+        .panel {
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 80vh;
+            border-radius: 50px;
+            color: #fff;
+            cursor: pointer;
+            flex: 0.5;
+            margin: 10px;
+            position: relative;
+            -webkit-transition: all 700ms ease-in;
+        }
+
+        .panel h3 {
+            font-size: 24px;
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            margin: 0;
+            opacity: 0;
+        }
+
+        .panel.active {
+            flex: 5;
+        }
+
+        .panel.active h3 {
+            opacity: 1;
+            transition: opacity 0.3s ease-in 0.4s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="panel active"
+             style="background-image: url('images/image1.jpg')">
+            <h3>Forest-Pines</h3>
+        </div>
+
+        <div class="panel"
+             style="background-image: url('images/image2.jpg')">
+            <h3>Tree-Banyan</h3>
+        </div>
+
+        <div class="panel"
+             style="background-image: url('images/image3.jpg')">
+            <h3>Landscape-V</h3>
+        </div>
+
+        <div class="panel"
+             style="background-image: url('images/image4.jpg')">
+            <h3>Landscape-Clouds</h3>
+        </div>
+        <div class="panel"
+             style="background-image: url('images/image5.jpg')">
+            <h3>Beach-Sea</h3>
+
+
+    </div>
+
+    <script>
+        const panels = document.querySelectorAll('.panel');
+
+        panels.forEach(panel => {
+            panel.addEventListener('click', () => {
+                removeActiveClasses();
+                panel.classList.add('active');
+            });
+        });
+
+        function removeActiveClasses() {
+            panels.forEach(panel => {
+                panel.classList.remove('active');
+            });
+        }
+    </script>
+
+</body>
+</html>
